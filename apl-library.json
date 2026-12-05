@@ -1,0 +1,20 @@
+{
+  "name": "cogapp",
+  "package": "cogapp",
+  "version": "1.0.0",
+  "title": "مكتبة cogapp — مكتبة cogapp للغة APL للغة APL",
+  "description": "مكتبة cogapp للغة APL. كلمات عربية للغة APL تلف حزمة cogapp.",
+  "entry": "cogapp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cogapp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cogapp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cogapp"
+}
