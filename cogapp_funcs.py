@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة cogapp لـ APL.
 
-مكتبة cogapp للغة APL.
+مكتبة cogapp — مكتبة cogapp للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية cogapp، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -45,7 +45,6 @@ COGAPP_FUNCS = {
     "كوجاب_تيست_كوجاب_تشيكسوم_تيستس_تيست_تامبيريد_تشيكسوم_اوتبوت": "cogapp.test_cogapp.ChecksumTests.test_tampered_checksum_output",
     "كوجاب_تيست_كوجاب_تشيكسوم_تيستس_تيست_تشيك_تشيكسوم_اوتبوت": "cogapp.test_cogapp.ChecksumTests.test_check_checksum_output",
     "كوجاب_تيست_كوجاب_تشيكسوم_تيستس_تيست_تشيك_ولد_تشيكسوم_فورمات": "cogapp.test_cogapp.ChecksumTests.test_check_old_checksum_format",
-    "كوجاب_تيست_كوجاب_تشيكسوم_تيستس_تيست_يكسيس_ويث_تشيكسوم_ريموفيس_هاش": "cogapp.test_cogapp.ChecksumTests.test_excise_with_checksum_removes_hash",
     "كوجاب_تيست_كوجاب_تيست_كاس_ويث_تيمب_دير": "cogapp.test_cogapp.TestCaseWithTempDir",
     "كوجاب_تيست_كوجاب_تيست_كاس_ويث_تيمب_دير_اسيرت_فيليس_سام": "cogapp.test_cogapp.TestCaseWithTempDir.assertFilesSame",
     "كوجاب_تيست_كوجاب_تيست_كاس_ويث_تيمب_دير_اسيرت_ملف_كونتينت": "cogapp.test_cogapp.TestCaseWithTempDir.assertFileContent",
@@ -133,7 +132,6 @@ COGAPP_FUNCS = {
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_نو_اوتبوت_عند_كل": "cogapp.test_cogapp.CogTestsInMemory.test_no_output_at_all",
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_نو_فينال_نيولين": "cogapp.test_cogapp.CogTestsInMemory.test_no_final_newline",
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_نو_كوج": "cogapp.test_cogapp.CogTestsInMemory.test_no_cog",
-    "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_ونريلاتيد_تريبل_كلوسينج_براكيتس": "cogapp.test_cogapp.CogTestsInMemory.test_unrelated_triple_closing_brackets",
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_يمبتي_اوتل": "cogapp.test_cogapp.CogTestsInMemory.test_empty_outl",
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_يمبتي_كوج": "cogapp.test_cogapp.CogTestsInMemory.test_empty_cog",
     "كوجاب_تيست_كوجاب_كوج_تيستس_ين_ميموري_تيست_يندينتيد_كود": "cogapp.test_cogapp.CogTestsInMemory.test_indented_code",
@@ -162,6 +160,7 @@ COGAPP_FUNCS = {
     "كوجاب_تيست_كوجاب_كوستوم_ماركير_تيستس_تيست_تشانج_جوست_واحد_ماركير": "cogapp.test_cogapp.CustomMarkerTests.test_change_just_one_marker",
     "كوجاب_تيست_كوجاب_كوستوم_ماركير_تيستس_تيست_كوستومير_ماركيرس": "cogapp.test_cogapp.CustomMarkerTests.test_customer_markers",
     "كوجاب_تيست_كوجاب_ملف_ستروكتور_تيستس": "cogapp.test_cogapp.FileStructureTests",
+    "كوجاب_تيست_كوجاب_ملف_ستروكتور_تيستس_تيست_بدء_ويث_نهاية": "cogapp.test_cogapp.FileStructureTests.test_start_with_end",
     "كوجاب_تيست_كوجاب_ملف_ستروكتور_تيستس_تيست_بدء_ويث_يو": "cogapp.test_cogapp.FileStructureTests.test_start_with_eoo",
     "كوجاب_تيست_كوجاب_ملف_ستروكتور_تيستس_تيست_بداية_نو_نهاية": "cogapp.test_cogapp.FileStructureTests.test_begin_no_end",
     "كوجاب_تيست_كوجاب_ملف_ستروكتور_تيستس_تيست_تو_بيجينس": "cogapp.test_cogapp.FileStructureTests.test_two_begins",
@@ -191,15 +190,22 @@ COGAPP_FUNCS = {
     "كوجاب_تيست_ماكيفيليس_سيمبل_تيستس_تيست_وفيرلابينج": "cogapp.test_makefiles.SimpleTests.test_overlapping",
     "كوجاب_تيست_ماكيفيليس_سيمبل_تيستس_ضبط_وب": "cogapp.test_makefiles.SimpleTests.setUp",
     "كوجاب_تيست_ماكيفيليس_سيمبل_تيستس_يكسيستس": "cogapp.test_makefiles.SimpleTests.exists",
-    "كوجاب_تيست_وهيتيوتيلس_تيست_ريندينت_بلوك": "cogapp.test_whiteutils.test_reindent_block",
-    "كوجاب_تيست_وهيتيوتيلس_تيست_كومون_بريفيكس": "cogapp.test_whiteutils.test_common_prefix",
-    "كوجاب_تيست_وهيتيوتيلس_تيست_وهيت_بريفيكس": "cogapp.test_whiteutils.test_white_prefix",
-    "كوجاب_خيارات_كوج_خيارات": "cogapp.options.CogOptions",
-    "كوجاب_خيارات_كوج_خيارات_بارس_ارجس": "cogapp.options.CogOptions.parse_args",
-    "كوجاب_خيارات_كوج_خيارات_فورمات_هيلب": "cogapp.options.CogOptions.format_help",
-    "كوجاب_خيارات_كوج_خيارات_كلون": "cogapp.options.CogOptions.clone",
-    "كوجاب_خيارات_ماركيرس": "cogapp.options.Markers",
-    "كوجاب_خيارات_ماركيرس_فروم_ارج": "cogapp.options.Markers.from_arg",
+    "كوجاب_تيست_وهيتيوتيلس_ريندينت_بلوك_تيستس": "cogapp.test_whiteutils.ReindentBlockTests",
+    "كوجاب_تيست_وهيتيوتيلس_ريندينت_بلوك_تيستس_تيست_ريل_بلوك": "cogapp.test_whiteutils.ReindentBlockTests.test_real_block",
+    "كوجاب_تيست_وهيتيوتيلس_ريندينت_بلوك_تيستس_تيست_سينجل_سطر": "cogapp.test_whiteutils.ReindentBlockTests.test_single_line",
+    "كوجاب_تيست_وهيتيوتيلس_ريندينت_بلوك_تيستس_تيست_نون_تيرم_سطر": "cogapp.test_whiteutils.ReindentBlockTests.test_non_term_line",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس": "cogapp.test_whiteutils.CommonPrefixTests",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس_تيست_بلانك_سطر": "cogapp.test_whiteutils.CommonPrefixTests.test_blank_line",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس_تيست_ديجينيرات_كاسيس": "cogapp.test_whiteutils.CommonPrefixTests.test_degenerate_cases",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس_تيست_ديكريسينج_لينجثس": "cogapp.test_whiteutils.CommonPrefixTests.test_decreasing_lengths",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس_تيست_نو_كومون_بريفيكس": "cogapp.test_whiteutils.CommonPrefixTests.test_no_common_prefix",
+    "كوجاب_تيست_وهيتيوتيلس_كومون_بريفيكس_تيستس_تيست_وسوال_كاسيس": "cogapp.test_whiteutils.CommonPrefixTests.test_usual_cases",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس": "cogapp.test_whiteutils.WhitePrefixTests",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس_تيست_بلانك_أسطر_ار_يجنوريد": "cogapp.test_whiteutils.WhitePrefixTests.test_blank_lines_are_ignored",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس_تيست_تاب_تشاراكتيرس": "cogapp.test_whiteutils.WhitePrefixTests.test_tab_characters",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس_تيست_ديكريسينج_لينجثس": "cogapp.test_whiteutils.WhitePrefixTests.test_decreasing_lengths",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس_تيست_سينجل_سطر": "cogapp.test_whiteutils.WhitePrefixTests.test_single_line",
+    "كوجاب_تيست_وهيتيوتيلس_وهيت_بريفيكس_تيستس_تيست_مولتي_سطر": "cogapp.test_whiteutils.WhitePrefixTests.test_multi_line",
     "كوجاب_كوجاب_جد_كوج_ساورك": "cogapp.cogapp.find_cog_source",
     "كوجاب_كوجاب_كوج": "cogapp.cogapp.Cog",
     "كوجاب_كوجاب_كوج_أضف_إلى_تضمين_مسار": "cogapp.cogapp.Cog.add_to_include_path",
@@ -212,6 +218,7 @@ COGAPP_FUNCS = {
     "كوجاب_كوجاب_كوج_بروسيس_نص": "cogapp.cogapp.Cog.process_string",
     "كوجاب_كوجاب_كوج_بروسيس_واحد_ملف": "cogapp.cogapp.Cog.process_one_file",
     "كوجاب_كوجاب_كوج_بروسيس_ويلدكاردس": "cogapp.cogapp.Cog.process_wildcards",
+    "كوجاب_كوجاب_كوج_تشيك_فيليد": "cogapp.cogapp.CogCheckFailed",
     "كوجاب_كوجاب_كوج_جينيراتور": "cogapp.cogapp.CogGenerator",
     "كوجاب_كوجاب_كوج_جينيراتور_اوت": "cogapp.cogapp.CogGenerator.out",
     "كوجاب_كوجاب_كوج_جينيراتور_اوتل": "cogapp.cogapp.CogGenerator.outl",
@@ -221,6 +228,13 @@ COGAPP_FUNCS = {
     "كوجاب_كوجاب_كوج_جينيراتور_خطأ": "cogapp.cogapp.CogGenerator.error",
     "كوجاب_كوجاب_كوج_جينيراتور_مسج": "cogapp.cogapp.CogGenerator.msg",
     "كوجاب_كوجاب_كوج_جينيراتور_يفالوات": "cogapp.cogapp.CogGenerator.evaluate",
+    "كوجاب_كوجاب_كوج_جينيراتيد_خطأ": "cogapp.cogapp.CogGeneratedError",
+    "كوجاب_كوجاب_كوج_خطأ": "cogapp.cogapp.CogError",
+    "كوجاب_كوجاب_كوج_خيارات": "cogapp.cogapp.CogOptions",
+    "كوجاب_كوجاب_كوج_خيارات_أضف_إلى_تضمين_مسار": "cogapp.cogapp.CogOptions.add_to_include_path",
+    "كوجاب_كوجاب_كوج_خيارات_بارس_ارجس": "cogapp.cogapp.CogOptions.parse_args",
+    "كوجاب_كوجاب_كوج_خيارات_فاليدات": "cogapp.cogapp.CogOptions.validate",
+    "كوجاب_كوجاب_كوج_خيارات_كلون": "cogapp.cogapp.CogOptions.clone",
     "كوجاب_كوجاب_كوج_ريبلاك_ملف": "cogapp.cogapp.Cog.replace_file",
     "كوجاب_كوجاب_كوج_ريستور_تضمين_مسار": "cogapp.cogapp.Cog.restore_include_path",
     "كوجاب_كوجاب_كوج_ساف_تضمين_مسار": "cogapp.cogapp.Cog.save_include_path",
@@ -231,6 +245,9 @@ COGAPP_FUNCS = {
     "كوجاب_كوجاب_كوج_هل_بداية_سبيك_سطر": "cogapp.cogapp.Cog.is_begin_spec_line",
     "كوجاب_كوجاب_كوج_هل_نهاية_اوتبوت_سطر": "cogapp.cogapp.Cog.is_end_output_line",
     "كوجاب_كوجاب_كوج_هل_نهاية_سبيك_سطر": "cogapp.cogapp.Cog.is_end_spec_line",
+    "كوجاب_كوجاب_كوج_وساج_خطأ": "cogapp.cogapp.CogUsageError",
+    "كوجاب_كوجاب_كوج_وسير_استثناء": "cogapp.cogapp.CogUserException",
+    "كوجاب_كوجاب_كوج_ينتيرنال_خطأ": "cogapp.cogapp.CogInternalError",
     "كوجاب_كوجاب_مين": "cogapp.cogapp.main",
     "كوجاب_ماكيفيليس_احذف_فيليس": "cogapp.makefiles.remove_files",
     "كوجاب_ماكيفيليس_ماك_فيليس": "cogapp.makefiles.make_files",
@@ -252,22 +269,17 @@ COGAPP_FUNCS = {
     "كوجاب_وهيتيوتيلس_ريندينت_بلوك": "cogapp.whiteutils.reindent_block",
     "كوجاب_وهيتيوتيلس_كومون_بريفيكس": "cogapp.whiteutils.common_prefix",
     "كوجاب_وهيتيوتيلس_وهيت_بريفيكس": "cogapp.whiteutils.white_prefix",
-    "كوجاب_يرورس_كوج_تشيك_فيليد": "cogapp.errors.CogCheckFailed",
-    "كوجاب_يرورس_كوج_جينيراتيد_خطأ": "cogapp.errors.CogGeneratedError",
-    "كوجاب_يرورس_كوج_خطأ": "cogapp.errors.CogError",
-    "كوجاب_يرورس_كوج_وساج_خطأ": "cogapp.errors.CogUsageError",
-    "كوجاب_يرورس_كوج_وسير_استثناء": "cogapp.errors.CogUserException",
 }
 
 COGAPP_CONSTS = {
 }
 
-IMPORT_MODULES = ['cogapp', 'cogapp.cogapp', 'cogapp.errors', 'cogapp.hashhandler', 'cogapp.makefiles', 'cogapp.options', 'cogapp.test_cogapp', 'cogapp.test_makefiles', 'cogapp.test_whiteutils', 'cogapp.utils', 'cogapp.whiteutils']
+IMPORT_MODULES = ['cogapp', 'cogapp.cogapp', 'cogapp.hashhandler', 'cogapp.makefiles', 'cogapp.test_cogapp', 'cogapp.test_makefiles', 'cogapp.test_whiteutils', 'cogapp.utils', 'cogapp.whiteutils']
 IMPORT_CHECK = r"(?<![\w.])(?:cogapp)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 COGAPP_HELP = [
-    "# cogapp - مكتبة cogapp للغة APL",
+    "# cogapp - مكتبة cogapp — مكتبة cogapp للغة APL للغة APL",
 ]
 
 _COGAPP_TOKEN = re.compile(
