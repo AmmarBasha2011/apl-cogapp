@@ -3,7 +3,7 @@
  "package": "cogapp",
  "version": "1.0.0",
  "title": "مكتبة cogapp للغة APL",
- "description": "مكتبة cogapp للغة APL. كلمات عربية للغة APL تلف حزمة cogapp.",
+ "description": "توليد محتوى داخل الملفات بتنفيذ مقتطفات بايثون بأسماء عربية: معالجة الوسائط.",
  "entry": "cogapp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
